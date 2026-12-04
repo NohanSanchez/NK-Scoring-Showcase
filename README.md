@@ -199,6 +199,11 @@ No se autoriza la reproducción, modificación o distribución del software sin 
 
 **Nohan & Kiki**
 
+## Co-Founders
+
+- [Mariangel Rodríguez](https://github.com/mariangelrodriguez09)
+  — Co-Founder & Software Developer
+
 Costa Rica
 
 2026 - Todos los derechos reservados.
